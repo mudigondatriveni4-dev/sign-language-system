@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Sign Language to Text System</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="main-container">
+
+    <h1>Sign Language to Text Conversion System</h1>
+    <p class="subtitle">Real-time Hand Gesture Recognition</p>
+
+    <div class="camera-section">
+
+        <!-- Start camera button -->
+        <button onclick="startCamera()">Start Camera</button>
+
+        <br><br>
+
+        <!-- Camera stream -->
+        <img id="videoFeed" width="600">
+
+    </div>
+
+    <div class="output-section">
+        <h3>Recognized Output</h3>
+        <p>Gesture will appear on the camera screen</p>
+    </div>
+
+</div>
+
+<script>
+
+function startCamera(){
+    document.getElementById("videoFeed").src = "/video";
+}
+
+</script>
+
+</body>
+</html>
